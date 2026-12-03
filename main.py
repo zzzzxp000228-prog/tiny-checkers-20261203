@@ -135,4 +135,4 @@ def run():
     credit-=n
     m=decode(z)
    g=post('/move',dict(game=g['game'],move=m))
-if __name__=='__main__':run()
+if __name__=='__main__': run()
