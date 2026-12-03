@@ -1,3 +1,4 @@
+# Bitboard bot
 import os,json,http.client
 XY=[(2*(i%4)+i//4%2,i//4) for i in range(32)]
 SQ=[chr(97+x)+str(y+1) for x,y in XY]
